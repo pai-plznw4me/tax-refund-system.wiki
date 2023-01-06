@@ -36,7 +36,7 @@ git clone https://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@github.com/pai-seocho
 > `conda activate deduction` 을 수행 후 아래 코드 실행
 ```
 cd /mnt/deduction
-pip install -r requirements-gpu.txt
+pip install -r requirements.txt
 
 ```
 
