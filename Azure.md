@@ -39,3 +39,8 @@ cd /mnt/deduction
 pip install -r requirements-gpu.txt
 
 ```
+
+#6. install django
+```python
+python manage.py runserver 0.0.0.0:8000
+```
